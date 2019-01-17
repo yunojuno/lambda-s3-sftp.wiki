@@ -1,0 +1,1 @@
+Installing python36 no longer works. Update the dockerfile to python37
